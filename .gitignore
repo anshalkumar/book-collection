@@ -1,0 +1,32 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Log Files
+*.log
+
+# OS files
+.DS_Store
+
+# IntelliJ IDEA files
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/modules/
+
+# Built artifacts
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Local properties
+local.properties
